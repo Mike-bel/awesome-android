@@ -6,6 +6,8 @@ Maybe it is not the most complete one, but must be the awesome one!
 
 # Category
 
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant.
+
 - [platform_frameworks_base](https://github.com/aosp-mirror/platform_frameworks_base): AOSP
 
 - [Articles](https://github.com/Mike-bel/Awesome_Android/blob/master/category/articles.md)
